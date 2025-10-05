@@ -1,7 +1,9 @@
+<h1 align="center">Hi 👋, I'm Priyanshu Shaw</h1>
+
 <p align="center">
   <img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="400" alt="Coding GIF"/>
 </p>
-<h1 align="center">Hi 👋, I'm Priyanshu Shaw</h1>
+
 <h3 align="center">I create practical tools and experiments in AI, productivity, and digital organization. Check out my projects below—everything here is      built with curiosity and a focus on real-world use. Open for ideas, feedback, and collaboration!</h3>
 
 - 🔭 I’m currently working on [Pure-Note](https://github.com/priyaanshu101/Pure-Note)
